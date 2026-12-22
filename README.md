@@ -11,6 +11,12 @@ npm run dev
 
 Open the local URL printed by Vite. Use `npm run build` to generate the production site in `dist/`, and `npm run preview` to preview that build locally.
 
+## Deploy to GitHub Pages
+
+In the repository, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**. Push the [Pages workflow](.github/workflows/pages.yml) to `master`. The workflow builds the site and publishes only `dist/`. You can check the deployment or rerun it from the **Actions** tab.
+
+If the browser blocks `/src/main.ts` with MIME type `video/mp2t`, Pages is serving the source checkout instead of the Vite build. The source HTML is meant for the Vite dev server; the production HTML points to compiled JavaScript under `/assets/`. Changing the script tag’s type will not fix source deployment.
+
 ## Update page content
 
 - **Chapter titles and descriptions:** Edit [src/content.ts](src/content.ts). The descriptions appear both on the homepage chapter list and on the individual chapter pages.
