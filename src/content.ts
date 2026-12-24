@@ -4,19 +4,19 @@ export const chapters = [
   {
     number: 'I',
     title: 'Engineering',
-    href: '#/engineering',
+    slug: 'engineering',
     description: 'Software projects, technical notes, and lessons learned.'
   },
   {
     number: 'II',
     title: 'Writing',
-    href: '#/writing',
+    slug: 'writing',
     description: 'An author’s journal, from early drafts and worldbuilding to finished fiction.'
   },
   {
     number: 'III',
     title: 'Tabletop',
-    href: '#/tabletop',
+    slug: 'tabletop',
     description: 'Dungeons & Dragons, Riftbound, and what happens around the table.'
   }
 ];
